@@ -2,13 +2,40 @@
 
 Research by Muzakkiruddin Ahmed Mohammed and collaborators in entity resolution, data governance, industrial knowledge extraction, and applied AI.
 
-[GitHub profile](https://github.com/MohdMuzakkiruddinAhmed) · [Google Scholar](https://scholar.google.com/citations?user=r8MAktAAAAAJ&hl=en) · [BibTeX](publications.bib)
+[GitHub profile](https://github.com/MohdMuzakkiruddinAhmed) · [Google Scholar](https://scholar.google.com/citations?user=r8MAktAAAAAJ&hl=en) · [BibTeX for existing published/preprint records](publications.bib)
 
-**16 distinct works:** 6 journal articles, 9 conference papers and book chapters, and 1 preprint. Bibliography checked on 30 September 2026.
+**23 distinct works and contributions:** 6 journal articles, 9 conference papers and book chapters, 6 accepted papers, 1 accepted poster, and 1 preprint. Existing published/preprint bibliography checked on 30 September 2026; accepted-work updates added on 7 December 2026.
 
-[Journal articles](#journal-articles) · [Conference papers and book chapters](#conference-papers-and-book-chapters) · [Preprint](#preprint)
+[Accepted IEEE 2026 works](#accepted-ieee-2026-works) · [Journal articles](#journal-articles) · [Conference papers and book chapters](#conference-papers-and-book-chapters) · [Preprint](#preprint)
 
 Springer chapters that are available online in 2026 but assigned to 2027 book volumes show both dates. Preprint and published versions of the same work are grouped together.
+
+## Accepted IEEE 2026 works
+
+### IEEE TPS 2026
+
+1. **Confidence-Calibrated Human Deferral for Trustworthy LLM Data Governance**<br>
+   *IEEE TPS 2026* — **Accepted**.
+
+### IEEE Big Data 2026
+
+1. **Evaluating Dataset Quality and Machine Learning Readiness with Tool-Grounded Agents**<br>
+   *IEEE Big Data 2026*, 12th Special Session on Intelligent Data Mining — **Accepted**. [Code](https://github.com/MohdMuzakkiruddinAhmed/dataset-quality-ai-readiness)
+
+2. **Traceable Entity Reconciliation for Enterprise Knowledge Graphs: Context, Query Correctness, and Scale**<br>
+   *IEEE Big Data 2026*, 6th Workshop on Knowledge Graphs and Big Data — **Accepted**. [Code](https://github.com/MohdMuzakkiruddinAhmed/traceable-entity-reconciliation)
+
+3. **Do LLM Agents Verify Their Data? Available vs. Enforced Checks in Data Mining**<br>
+   *IEEE Big Data 2026*, 4th International Workshop on Trustworthy and Aligned AI: Governance, Controllability and Safety — **Accepted**.
+
+4. **Risk-Aware Evidence Acquisition for Master-Data Consolidation**<br>
+   *IEEE Big Data 2026*, 4th International Workshop on Trustworthy and Aligned AI: Governance, Controllability and Safety — **Accepted**. [Code](https://github.com/MohdMuzakkiruddinAhmed/Risk-Aware-Evidence-Acquisition-for-Master-Data-Consolidation)
+
+5. **Metadata-Weighted Calibration for Reducing False Positives under Temporal Shift in Network Anomaly Detection**<br>
+   *IEEE Big Data 2026*, **Undergraduate Track** — **Accepted**.
+
+6. **Policy-Consistent Federated Learning: Dynamic Governance and Auditable Aggregation**<br>
+   *IEEE Big Data 2026* — **Accepted poster**. High school student collaboration. [Code](https://github.com/MohdMuzakkiruddinAhmed/policy-consistent-federated-learning)
 
 ## Journal articles
 

@@ -26,6 +26,35 @@ I build intelligent data pipelines that connect generative AI with data quality:
 
 My publications cover entity resolution, multi-agent systems, industrial information extraction, and data governance.
 
+### Accepted IEEE Contributions — 2026
+
+**IEEE TPS 2026**
+
+- **Confidence-Calibrated Human Deferral for Trustworthy LLM Data Governance**<br>
+  **Accepted**
+
+**IEEE Big Data 2026**
+
+- **Evaluating Dataset Quality and Machine Learning Readiness with Tool-Grounded Agents**<br>
+  12th Special Session on Intelligent Data Mining · **Accepted** · [Code](https://github.com/MohdMuzakkiruddinAhmed/dataset-quality-ai-readiness)
+
+- **Traceable Entity Reconciliation for Enterprise Knowledge Graphs: Context, Query Correctness, and Scale**<br>
+  6th Workshop on Knowledge Graphs and Big Data · **Accepted** · [Code](https://github.com/MohdMuzakkiruddinAhmed/traceable-entity-reconciliation)
+
+- **Do LLM Agents Verify Their Data? Available vs. Enforced Checks in Data Mining**<br>
+  4th International Workshop on Trustworthy and Aligned AI: Governance, Controllability and Safety · **Accepted**
+
+- **Risk-Aware Evidence Acquisition for Master-Data Consolidation**<br>
+  4th International Workshop on Trustworthy and Aligned AI: Governance, Controllability and Safety · **Accepted** · [Code](https://github.com/MohdMuzakkiruddinAhmed/Risk-Aware-Evidence-Acquisition-for-Master-Data-Consolidation)
+
+- **Metadata-Weighted Calibration for Reducing False Positives under Temporal Shift in Network Anomaly Detection**<br>
+  Undergraduate Track · **Accepted**
+
+- **Policy-Consistent Federated Learning: Dynamic Governance and Auditable Aggregation**<br>
+  **Accepted poster** · High school student collaboration · [Code](https://github.com/MohdMuzakkiruddinAhmed/policy-consistent-federated-learning)
+
+### Published selections
+
 | Paper | Venue |
 | :--- | :--- |
 | [Privacy-Preserving Structured Knowledge Extraction from Census-Style Records Using a Hierarchical Multi-Agent Open-Weight LLM Architecture](https://doi.org/10.3390/knowledge6030023) · [Code](https://github.com/MohdMuzakkiruddinAhmed/census-pii-agents) | *Knowledge*, 2026 |
@@ -35,7 +64,7 @@ My publications cover entity resolution, multi-agent systems, industrial informa
 | [Retrieval-Augmented Multi-LLM Ensemble for Industrial Part Specification Extraction](https://doi.org/10.1109/KSE68178.2025.11309590) | IEEE KSE, 2025 |
 | [Policy-Aware Generative AI for Safe, Auditable Data Access Governance](https://doi.org/10.1109/KSE68178.2025.11309632) | IEEE KSE, 2025 |
 
-**[View all 16 works and full author lists](https://github.com/MohdMuzakkiruddinAhmed/MohdMuzakkiruddinAhmed/blob/main/PUBLICATIONS.md)** · [BibTeX](https://github.com/MohdMuzakkiruddinAhmed/MohdMuzakkiruddinAhmed/blob/main/publications.bib) · [Google Scholar](https://scholar.google.com/citations?user=r8MAktAAAAAJ&hl=en)
+**[View all 23 works and contributions](https://github.com/MohdMuzakkiruddinAhmed/MohdMuzakkiruddinAhmed/blob/main/PUBLICATIONS.md)** · [BibTeX: published/preprint records](https://github.com/MohdMuzakkiruddinAhmed/MohdMuzakkiruddinAhmed/blob/main/publications.bib) · [Google Scholar](https://scholar.google.com/citations?user=r8MAktAAAAAJ&hl=en)
 
 ## Selected projects
 
